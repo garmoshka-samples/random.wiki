@@ -1,6 +1,6 @@
 - Examples of my code:
  - [ruby - click here](https://github.com/garmoshka-samples/random) - module for chat, which connects random users based on their preferences
- - [node - click here](https://github.com/garmoshka-samples/score-machine/tree/master/scoreMachine) - module for chat, which assessing users behavior and rewards or penalizes
+ - [node - click here](https://github.com/garmoshka-samples/score-machine) - module for chat, which assessing users behavior and rewards or penalizes
  - [angular - click here](https://github.com/garmoshka-mo/spotiplay/blob/master/app/src/music/Queue.js) - module to enqueue songs to spotify playlist
 - [library for nodejs - click here](https://github.com/garmoshka-mo/mo-wire) - my idea of alternative for promises and async lib: (alpha version)
 - [spotiplay - click here](https://github.com/garmoshka-mo/spotiplay) - app for playlists sorting for spotify: (angularJS)
